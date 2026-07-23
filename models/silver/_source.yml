@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: bronze
+    description: "Bronze Mssql into snowflake"
+    database: "DB_M2BI_BRONZE"
+    schema: adn
+
+    tables:
+      - name: family
+        description: "Table FAMILY"
