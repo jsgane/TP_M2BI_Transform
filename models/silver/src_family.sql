@@ -1,7 +1,7 @@
 {{ config(materialized='table') }}
 
 
-with src_family as 
+with silver_family as 
 (
     select rfam_acc,
            rfam_id, 
@@ -9,4 +9,4 @@ with src_family as
     from {{ source('bronze', 'family') }}
 )
 
-select * from src_family
+select * from silver_family
